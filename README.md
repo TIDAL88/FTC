@@ -1,4 +1,4 @@
-# Fleet Testing Commands (CTC)
+# Fleet Testing Commands (FTC)
 
 A simple mod that adds a few useful commands to test fleets and bounties. Can safely be added to an ongoing save or removed. Compatible with **0.98.5**.
 
