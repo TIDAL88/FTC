@@ -4,7 +4,7 @@ A simple mod that adds a few useful commands to test fleets and bounties. Can sa
 
 ## Current commands
 * **`MakeOfficer`**: Creates an officer with the exact personality, skills and level provided. Automatically added to a selected ship.
-* **`AdjustOfficerSkill`**: Adjust the skills of an officer. Can remove or add a new skill, with various parameters to get the exact one.
+* **`AdjustOfficerSkill`**: Adjust the skills of an officer. Can remove or add a new skill, with various parameters to get the exact officer to modify.
 * **`AddSpecials`**: Exactly what it does, adds special items in bulk.
 * **`StartMagicBounty`**: Starts a MagicLib bounty board bounty and spawns the fleet, can reset active or completed bounties as well.
 * **`StartIBB`**: Starts a specific IBB bounty directly and spawns its fleet. Does not affect your current IBB progress.
