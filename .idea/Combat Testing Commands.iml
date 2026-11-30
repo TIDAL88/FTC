@@ -12,11 +12,11 @@
     <orderEntry type="library" exported="" name="LazyLib" level="project" />
     <orderEntry type="library" exported="" name="Kotlin-Runtime" level="project" />
     <orderEntry type="library" exported="" name="MagicLib" level="project" />
-    <orderEntry type="library" exported="" name="lw_Console" level="project" />
     <orderEntry type="library" exported="" name="SWP" level="project" />
     <orderEntry type="library" exported="" name="starfarer_obf" level="project" />
     <orderEntry type="library" exported="" name="fs.common_obf" level="project" />
     <orderEntry type="library" exported="" name="json" level="project" />
     <orderEntry type="library" exported="" name="lwjgl_util" level="project" />
+    <orderEntry type="library" exported="" name="lw_Console" level="project" />
   </component>
 </module>
