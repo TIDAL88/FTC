@@ -131,7 +131,7 @@ class RespawnFleet : BaseCommandWithSuggestion {
 
         if (query.equals("snapshot", true) || Snapshots.get(location) == null) {
             val taken = Snapshots.take(location)
-            Console.showMessage("Snapshot of ${location.name}: ${taken.size} fleets. It stays until you run 'respawnfleet snapshot' or reload the game.")
+            Console.showMessage("Snapshot of ${location.name}: ${taken.size} fleets. It stays until 'respawnfleet snapshot' is ran or reload the game.")
             if (query.isEmpty() || query.equals("snapshot", true)) {
                 list(taken)
                 return CommandResult.SUCCESS
@@ -159,7 +159,7 @@ class RespawnFleet : BaseCommandWithSuggestion {
             Console.showException("Respawning ${picked.name} failed:", ex)
             return CommandResult.ERROR
         }
-        Console.showMessage("Respawned ${fleet.name} next to you with ${fleet.fleetData.membersListCopy.size} ships.")
+        Console.showMessage("Respawned ${fleet.name} next to player fleet with ${fleet.fleetData.membersListCopy.size} ships.")
         return CommandResult.SUCCESS
     }
 

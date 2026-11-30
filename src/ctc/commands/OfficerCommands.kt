@@ -23,7 +23,7 @@ class MakeOfficer : BaseCommandWithSuggestion {
         }
         val level = parts[1].toIntOrNull()
         if (level == null || level < 1) {
-            Console.showMessage("Level must be a whole number of at least 1.")
+            Console.showMessage("Level must at least be 1.")
             return CommandResult.BAD_SYNTAX
         }
 
@@ -46,7 +46,7 @@ class MakeOfficer : BaseCommandWithSuggestion {
         val shipQuery = parts.drop(index).joinToString(" ")
         val ship = if (shipQuery.isNotEmpty()) Common.findMember(shipQuery) else null
         if (shipQuery.isNotEmpty() && ship == null) {
-            Console.showMessage("'${parts[index]}' isn't a skill id and no ship in your fleet matches '$shipQuery'.")
+            Console.showMessage("'${parts[index]}' isn't a skill id and no ship in the fleet matches '$shipQuery'.")
             return CommandResult.ERROR
         }
 
@@ -66,7 +66,7 @@ class MakeOfficer : BaseCommandWithSuggestion {
         if (ship != null) {
             ship.captain?.takeIf { !it.isDefault && it !== Global.getSector().playerPerson }?.let { Console.showMessage("${it.name.fullName} was unassigned from ${ship.shipName}.") }
             if (ship.captain === Global.getSector().playerPerson) {
-                Console.showMessage("${ship.shipName} is your flagship, the officer was left unassigned.")
+                Console.showMessage("${ship.shipName} is the flagship, the officer is left unassigned.")
             } else {
                 ship.captain = person
             }
@@ -75,7 +75,7 @@ class MakeOfficer : BaseCommandWithSuggestion {
         data.syncIfNeeded()
 
         val max = plugin.getMaxLevel(person)
-        if (level > max) Console.showMessage("Note: level $level is above the normal officer cap of $max.")
+        if (level > max) Console.showMessage("Level $level is above the current cap of $max.")
         Console.showMessage("Created ${Common.describe(person)}.")
         Console.showMessage("Skills: ${Common.skillSummary(person)}")
         return CommandResult.SUCCESS

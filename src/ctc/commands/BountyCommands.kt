@@ -26,7 +26,7 @@ class StartMagicBounty : BaseCommandWithSuggestion {
         val parts = Common.tokens(args)
         val keys = (MagicBountyLoader.BOUNTIES.keys + coordinator.activeBounties.keys).toSortedSet()
         if (parts.isEmpty()) {
-            Console.showMessage("MagicLib bounties (${keys.size}):")
+            Console.showMessage("Bounty board bounties (${keys.size}):")
             for (key in keys) Console.showMessage("  $key  ${status(coordinator, key)}")
             return CommandResult.SUCCESS
         }
@@ -40,7 +40,7 @@ class StartMagicBounty : BaseCommandWithSuggestion {
             it.firstOrNull()
         }
         if (key == null) {
-            Console.showMessage("No MagicLib bounty matches '$query'. Run 'startmagicbounty' to list them.")
+            Console.showMessage("No Bounty board bounty matches '$query'. Run 'startmagicbounty' to list them.")
             return CommandResult.ERROR
         }
         val existing = coordinator.getActiveBounty(key)
@@ -142,7 +142,7 @@ class StartIBB : BaseCommandWithSuggestion {
         Common.campaignOnly(context)?.let { return it }
         val tracker = Ibb.tracker()
         if (tracker == null) {
-            Console.showMessage("IBBS disabled.")
+            Console.showMessage("IBBs disabled.")
             return CommandResult.ERROR
         }
         tracker.refresh()
