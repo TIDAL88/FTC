@@ -1,0 +1,15 @@
+{
+    "id": "combat_testing_commands",
+    "name": "Combat Testing Commands",
+    "author": "TIDAL",
+    "utility": "true",
+    "version": "1.0.0",
+    "description": "A couple of commands I made to test fleets more easily.",
+    "gameVersion": "0.98.5a-RC4",
+    "jars": ["jars/CombatTestingCommands.jar"],
+    "dependencies": [
+        {"id": "lw_lazylib", "name": "LazyLib"},
+        {"id": "lw_console", "name": "Console Commands"},
+        {"id": "MagicLib", "name": "MagicLib"}
+    ]
+}
