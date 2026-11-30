@@ -23,7 +23,7 @@
     # If you use major.minor notation you can just leave patch as 0
     "modVersion":
     {
-        "major":1,
+        "major":0,
         "minor":0,
         "patch":0
     },

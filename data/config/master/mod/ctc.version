@@ -12,7 +12,7 @@
     # that the JRE that ships with Starsector does not include).
     #
     # A link to the raw .version JSON data
-    "masterVersionFile":"https://raw.githubusercontent.com/LazyWizard/version-checker/master/mod/versionchecker.version",
+    "masterVersionFile":"https://raw.githubusercontent.com/TIDAL88/FTC/refs/heads/master/data/config/master/mod/ctc.version",
 
     # The name that is displayed in-game for your mod
     "modName":"Fleet Testing Commands",
